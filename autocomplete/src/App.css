@@ -1,0 +1,58 @@
+/* Just the basics: padding, border, background-color, position. */
+.page {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+.heading {
+  margin-bottom: 16px;
+}
+.search-shell {
+  position: relative;
+  width: 300px;
+}
+.search-input {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #999;
+}
+.clear-btn {
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  border: 1px solid #999;
+  background: #fff;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.status-row {
+  padding: 8px;
+  color: #666;
+}
+.status-row.error {
+  color: red;
+}
+.option {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+.option.active {
+  background: #eee;
+}
+.hint {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666;
+}
