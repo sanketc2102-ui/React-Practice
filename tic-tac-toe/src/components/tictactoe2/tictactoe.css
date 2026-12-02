@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board {
+  display: grid;
+  gap: 8px;
+}
+
+.cell {
+  width: 48px;
+  height: 48px;
+  border: 2px double dodgerblue;
+  cursor: pointer;
+  text-align: center;
+  font-size: 2.5rem;
+}
