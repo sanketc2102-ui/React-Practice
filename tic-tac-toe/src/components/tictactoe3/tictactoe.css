@@ -1,0 +1,22 @@
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+.board {
+  display: grid;
+  gap: 8px;
+  justify-content: center;
+}
+
+.cell {
+  width: 48px;
+  height: 48px;
+  border: 1px solid;
+  text-align: center;
+  font-size: 2.25rem;
+  cursor: pointer;
+}
