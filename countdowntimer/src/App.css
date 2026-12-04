@@ -1,24 +1,13 @@
 .container {
-  width: 550px;
-  margin: auto;
-
   display: flex;
   flex-direction: column;
-  gap: 25px;
   align-items: center;
+  gap: 25px;
 }
 
 .inputs input {
   width: 48px;
   height: 48px;
-}
-
-input {
+  font-size: 1.75rem;
   text-align: center;
-  font-size: 1.5rem;
-}
-
-.btns {
-  display: flex;
-  gap: 8px;
 }

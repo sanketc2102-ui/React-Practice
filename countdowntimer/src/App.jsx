@@ -1,6 +1,6 @@
 import "./App.css";
-import CountDowntimer3 from "./components/CountDowntimer3";
+import CountDownTimer4 from "./components/CountDownTimer4";
 
 export default function App() {
-  return <CountDowntimer3 />;
+  return <CountDownTimer4 />;
 }
