@@ -1,50 +1,41 @@
-*,
-*::after,
-*::before {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
   background: linear-gradient(to right, dodgerblue, palegreen);
-  margin-top: 50px;
 }
 
-.calculator {
+.calc {
   display: grid;
   grid-template-columns: repeat(4, 6rem);
-  grid-template-rows: minmax(7rem, auto) repeat(5, 6rem);
+  grid-template-rows: 7rem repeat(6, 6rem);
   justify-content: center;
 }
 
-.calculator button {
-  font-size: 2rem;
-  border: 1px solid white;
-  background-color: rgba(255, 255, 255, 0.7);
-  cursor: pointer;
-}
-
-.output {
+.ouputs {
   grid-column: 1 / -1;
   color: white;
   background-color: black;
 
   display: flex;
   flex-direction: column;
-  align-items: end;
+  align-items: flex-end;
   justify-content: space-between;
-  padding: 1rem;
+  padding: 15px;
 }
 
 .span-two {
   grid-column: span 2;
 }
 
-.current {
+button {
+  cursor: pointer;
   font-size: 2rem;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid white;
 }
 
 .previous {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
+}
+
+.current {
+  font-size: 2rem;
 }
