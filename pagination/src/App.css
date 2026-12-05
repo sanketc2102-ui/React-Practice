@@ -1,44 +1,47 @@
-body {
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  justify-content: center;
+  gap: 10px;
+}
+
+.products li {
+  list-style: none;
+  background: hotpink;
+  border-radius: 25px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+li img {
+  background-color: pink;
+  border-radius: 10px;
+}
+
+li p {
+  color: white;
   font-family: sans-serif;
-}
-
-.container {
-  width: 1080px;
-  margin: 0 auto;
-}
-
-.loader {
-  font-size: 3rem;
-  color: hotpink;
-  text-align: center;
 }
 
 .pagination {
   display: flex;
-  gap: 10px;
+  justify-content: center;
+  gap: 20px;
 }
 
 .pagination span {
-  border: 1px solid;
-  padding: 16px 20px;
+  border: 1px solid hotpink;
+  padding: 15px 20px;
+  font-size: 1.25rem;
+  border-radius: 10px;
   cursor: pointer;
 }
 
-.active {
+.active-page {
   background-color: dodgerblue;
+  border: 2px dotted hotpink;
   color: white;
-}
-
-ul {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-}
-
-li {
-  border-bottom: 2px solid gainsboro;
-  list-style: none;
-  padding: 5px;
-  font-size: 1.1rem;
-  font-weight: 500;
 }

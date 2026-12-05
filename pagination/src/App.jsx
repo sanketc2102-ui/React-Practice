@@ -1,6 +1,6 @@
 import "./App.css";
-import Posts from "./components/pagination4/Posts";
+import Products from "./components/pagination5/Products";
 
 export default function App() {
-  return <Posts />;
+  return <Products />;
 }
